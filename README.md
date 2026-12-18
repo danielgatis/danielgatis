@@ -4,7 +4,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [danielgatis/rembg](https://github.com/danielgatis/rembg) - Rembg is a tool to remove images background (1 day ago)
+- [danielgatis/rembg](https://github.com/danielgatis/rembg) - Rembg is a tool to remove images background (today)
 - [conda-forge/rembg-feedstock](https://github.com/conda-forge/rembg-feedstock) - A conda-smithy repository for rembg. (3 days ago)
 - [danielgatis/go-ssd1680](https://github.com/danielgatis/go-ssd1680) - SSD1680 driver 2.13 E-Ink (1 month ago)
 - [danielgatis/go-sh1106](https://github.com/danielgatis/go-sh1106) - SH1106 driver 1.3 OLED (1 month ago)
@@ -20,7 +20,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [danielgatis/rembg](https://github.com/danielgatis/rembg) ([v2.0.93](https://github.com/danielgatis/rembg/releases/tag/v2.0.93), 3 days ago) - Rembg is a tool to remove images background
+- [danielgatis/rembg](https://github.com/danielgatis/rembg) ([v2.0.94](https://github.com/danielgatis/rembg/releases/tag/v2.0.94), today) - Rembg is a tool to remove images background
 - [TooTallNate/nx.js](https://github.com/TooTallNate/nx.js) ([v1.0.0-beta.8](https://github.com/TooTallNate/nx.js/releases/tag/v1.0.0-beta.8), 6 days ago) - JavaScript runtime for Nintendo Switch homebrew applications
 - [shellhub-io/shellhub](https://github.com/shellhub-io/shellhub) ([v0.33.0](https://github.com/shellhub-io/shellhub/releases/tag/v0.33.0), 1 week ago) - :computer: Get seamless remote access to any Linux device. Centralized SSH for the edge and cloud computing
 - [danielgatis/go-ssd1680](https://github.com/danielgatis/go-ssd1680) ([v1.0.0](https://github.com/danielgatis/go-ssd1680/releases/tag/v1.0.0), 1 month ago) - SSD1680 driver 2.13 E-Ink
@@ -28,6 +28,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Warn when SAM's encoder or decoder falls back to CPU](https://github.com/danielgatis/rembg/pull/897) on [danielgatis/rembg](https://github.com/danielgatis/rembg) (today)
 
 #### ⭐ Recent Stars
 
