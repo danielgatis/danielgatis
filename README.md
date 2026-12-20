@@ -28,8 +28,6 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Use python-fastjsonschema in run requirements](https://github.com/conda-forge/rembg-feedstock/pull/44) on [conda-forge/rembg-feedstock](https://github.com/conda-forge/rembg-feedstock) (1 day ago)
-- [Warn when SAM's encoder or decoder falls back to CPU](https://github.com/danielgatis/rembg/pull/897) on [danielgatis/rembg](https://github.com/danielgatis/rembg) (2 days ago)
 
 #### ⭐ Recent Stars
 
