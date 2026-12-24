@@ -20,7 +20,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [danielgatis/rembg](https://github.com/danielgatis/rembg) ([v2.0.97](https://github.com/danielgatis/rembg/releases/tag/v2.0.97), 1 day ago) - Rembg is a tool to remove images background
+- [danielgatis/rembg](https://github.com/danielgatis/rembg) ([v2.0.98](https://github.com/danielgatis/rembg/releases/tag/v2.0.98), today) - Rembg is a tool to remove images background
 - [TooTallNate/nx.js](https://github.com/TooTallNate/nx.js) ([v1.0.0-beta.8](https://github.com/TooTallNate/nx.js/releases/tag/v1.0.0-beta.8), 1 week ago) - JavaScript runtime for Nintendo Switch homebrew applications
 - [shellhub-io/shellhub](https://github.com/shellhub-io/shellhub) ([v0.33.0](https://github.com/shellhub-io/shellhub/releases/tag/v0.33.0), 1 week ago) - :computer: Get seamless remote access to any Linux device. Centralized SSH for the edge and cloud computing
 - [danielgatis/go-ssd1680](https://github.com/danielgatis/go-ssd1680) ([v1.0.0](https://github.com/danielgatis/go-ssd1680/releases/tag/v1.0.0), 1 month ago) - SSD1680 driver 2.13 E-Ink
@@ -28,7 +28,6 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Keep input transparency in putalpha cutouts](https://github.com/danielgatis/rembg/pull/910) on [danielgatis/rembg](https://github.com/danielgatis/rembg) (1 day ago)
 
 #### ⭐ Recent Stars
 
