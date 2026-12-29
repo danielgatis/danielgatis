@@ -28,7 +28,6 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Return an empty mask for the remaining models when they find no subject](https://github.com/danielgatis/rembg/pull/926) on [danielgatis/rembg](https://github.com/danielgatis/rembg) (3 days ago)
 
 #### ⭐ Recent Stars
 
